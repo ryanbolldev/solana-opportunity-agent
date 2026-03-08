@@ -1,0 +1,20 @@
+# Solana Market Opportunity Agent Configuration
+
+# Wallet addresses to monitor for token purchases
+wallet_watchlist:
+  - "EXAMPLE_WALLET_ADDRESS_1"
+  - "EXAMPLE_WALLET_ADDRESS_2"
+
+# Minimum composite score (0-100) to trigger a Telegram alert
+min_score_threshold: 60
+
+# Minimum USD liquidity in the pool to pass risk filter
+min_liquidity_usd: 25000
+
+# Maximum price impact (%) for a $500 Jupiter swap quote
+max_price_impact_pct: 3.0
+
+# Telegram bot settings
+telegram:
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  chat_id: "YOUR_TELEGRAM_CHAT_ID"
